@@ -1,0 +1,10 @@
+import streamlit as st  
+loc = st.text_input("Pickup Address") 
+vin = st.text_input("VIN Number") 
+phone = st.text_input("Customer Phone #") 
+st.camera_input("Photo") 
+st.sidebar.title("Admin: Joplin Views") 
+if st.button("Search for Leads"):st.sidebar.success("AI scanning...") 
+prompt = st.chat_input("Ask AutoDash AI something...") 
+lead_keyword=st.sidebar.text_input("Lead Search Keyword") 
+if st.sidebar.button("AI Lead Hunter"): st.sidebar.success(f"Scanning Joplin for {lead_keyword}...") 
